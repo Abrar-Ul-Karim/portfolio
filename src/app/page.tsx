@@ -8,7 +8,6 @@ import Research from "@/components/layout/sections/research";
 import Education from "@/components/layout/sections/education";
 import ResumeCta from "@/components/layout/sections/resumeCta";
 import Contact from "@/components/layout/sections/contact";
-import IntroVideo from "@/components/layout/sections/IntroVideo";
 
 
 export default function Home() {
@@ -19,7 +18,6 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <IntroVideo />
         <Skills />
         <Projects />
         <Research />
