@@ -6,7 +6,6 @@ export default function CursorEffects() {
   const glowRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Touch ডিভাইসে mouse নেই, তাই কিছু চালানোর দরকার নেই
     const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     if (!canHover) return;
 
@@ -21,13 +20,11 @@ export default function CursorEffects() {
     const update = () => {
       raf = 0;
 
-      // পুরো page এর আভা
       if (glow && !reduceMotion) {
         glow.style.transform = `translate3d(${x - 200}px, ${y - 200}px, 0)`;
         glow.style.opacity = "1";
       }
 
-      // Card এর ভেতরের spotlight এর অবস্থান
       if (card) {
         const rect = card.getBoundingClientRect();
         card.style.setProperty("--mx", `${x - rect.left}px`);

@@ -20,12 +20,10 @@ export default function TypingText({
   const [deleting, setDeleting] = useState(false);
   const [reduce, setReduce] = useState(false);
 
-  // যাদের OS এ "reduce motion" অন করা, তাদের জন্য typing এর বদলে সরাসরি বদলাবে
   useEffect(() => {
     setReduce(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }, []);
 
-  // Typing / deleting animation
   useEffect(() => {
     if (reduce) return;
 
@@ -51,7 +49,6 @@ export default function TypingText({
     return () => clearTimeout(timer);
   }, [text, deleting, index, reduce, words, typingMs, deletingMs, pauseMs]);
 
-  // Reduced motion হলে ২.৫ সেকেন্ড পর পর শব্দ বদলাবে
   useEffect(() => {
     if (!reduce) return;
 
@@ -67,7 +64,6 @@ export default function TypingText({
 
   return (
     <>
-      {/* Screen reader শুধু সব role একবার পড়বে */}
       <span className="sr-only">{words.join(", ")}</span>
       <span aria-hidden="true">
         {text || "\u200B"}

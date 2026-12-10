@@ -25,7 +25,6 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-// Deploy এর পর Vercel এর আসল link দিয়ে বদলাও
 const SITE_URL = "https://abrarulkarim.vercel.app/";
 
 export const metadata: Metadata = {

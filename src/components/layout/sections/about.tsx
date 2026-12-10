@@ -8,7 +8,6 @@ export default function About() {
   return (
     <Section id="about" title="About Me">
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-        {/* About Description */}
         <Reveal className="space-y-4 text-[15px] leading-7 text-muted sm:space-y-5 sm:text-base sm:leading-8">
           {aboutParagraphs.map((text) => (
             <p key={text}>{text}</p>
@@ -17,7 +16,6 @@ export default function About() {
 
 
 
-        {/* Education Card */}
         <Reveal delay={120}>
           <div className="space-y-5">
             <div className="flex items-center gap-3">

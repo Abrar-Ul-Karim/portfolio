@@ -31,15 +31,13 @@ export const aboutParagraphs = [
   "I’m continuously working to strengthen my software engineering skills, deepen my understanding of software design principles and design patterns, and build practical solutions that combine thoughtful engineering with real-world problem-solving.",
 ];
 
-//export const certifications: { name: string; issuer: string; year: string }[] = [];
-
 
 
 export type Skill = {
   name: string;
   devicon?: string;
   invert?: boolean;
-  icon?: "api" | "key" | "database" | "oop" | "mvc" | "architecture" | "dsa"; // logo না থাকলে lucide icon
+  icon?: "api" | "key" | "database" | "oop" | "mvc" | "architecture" | "dsa";
 };
 
 export const skillGroups: { title: string; wide?: boolean; items: Skill[] }[] = [

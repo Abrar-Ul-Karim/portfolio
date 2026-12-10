@@ -192,7 +192,6 @@ export default function Research() {
                       </div>
                     </div>
 
-                    {/* Key Finding */}
                     <div className="tile rounded-xl border border-accent/30 bg-accent/10 p-4 sm:p-5">
                       <div className="flex items-center gap-2 text-violet-300">
                         <Activity size={17} />

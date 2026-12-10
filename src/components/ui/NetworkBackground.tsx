@@ -25,7 +25,6 @@ export default function NetworkBackground() {
     let resizeTimer: ReturnType<typeof setTimeout>;
 
     const setup = () => {
-      // CSS (fixed + h-lvh) থেকে আসল আকার নেওয়া হয়
       const rect = canvas.getBoundingClientRect();
       width = rect.width;
       height = rect.height;
@@ -108,7 +107,6 @@ export default function NetworkBackground() {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         const rect = canvas.getBoundingClientRect();
-        // আকার আসলে না বদলালে আবার সাজানোর দরকার নেই
         if (Math.abs(rect.width - lastW) < 1 && Math.abs(rect.height - lastH) < 1) return;
         setup();
         if (reduceMotion) draw();

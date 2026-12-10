@@ -39,7 +39,6 @@ export default function Contact() {
   return (
     <section className="border-t border-border py-12 sm:py-16 md:py-24">
       <div id="contact" className="mx-auto max-w-6xl scroll-mt-20 px-5 sm:px-6">
-        {/* বড় CTA card */}
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl border border-border bg-linear-to-br from-indigo-500/20 via-violet-500/10 to-transparent px-5 py-10 text-center sm:px-8 sm:py-14 md:px-16 md:py-20">
             <div
@@ -99,7 +98,6 @@ export default function Contact() {
           </div>
         </Reveal>
 
-        {/* Contact cards */}
         <div className="mt-4 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
           {contactCards.map((card, i) => (
             <Reveal key={card.label} delay={i * 70}>

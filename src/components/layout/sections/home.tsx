@@ -8,7 +8,6 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden pb-10 pt-24 sm:pb-12 sm:pt-28 lg:pb-16 lg:pt-30">
       <div className="mx-auto grid max-w-6xl items-start gap-8 px-5 sm:gap-10 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
-        {/* ---------- Text ---------- */}
         <div>
           <span className="inline-flex items-center gap-2.5 rounded-full border border-accent/30 bg-accent/15 px-4 py-2 text-sm text-violet-200">
             <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-emerald-400" />
@@ -51,15 +50,12 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* ---------- ছবি: ফোনে আগে (order-first), desktop এ ডান দিকে ---------- */}
         <div className="group relative order-first mx-auto w-full max-w-[17.5rem] sm:max-w-sm lg:order-none lg:max-w-none">
-          {/* Background glow */}
           <div
             aria-hidden="true"
             className="absolute left-1/2 top-1/2 h-[112%] w-[112%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-linear-to-b from-violet-500/35 to-indigo-600/10 blur-2xl transition-transform duration-700 group-hover:scale-110"
           />
 
-          {/* Card */}
           <div className="relative rounded-3xl border-2 border-white/10 bg-white/[0.03] p-2.5 backdrop-blur-sm transition-all duration-500 group-hover:-translate-y-2 group-hover:border-accent/60 group-hover:shadow-2xl group-hover:shadow-violet-500/30 sm:p-3">
             <Image
               src={profile.image}

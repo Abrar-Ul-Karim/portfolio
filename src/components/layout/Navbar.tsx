@@ -8,7 +8,6 @@ export default function Navbar() {
   const [active, setActive] = useState("");
   const [open, setOpen] = useState(false);
 
-  // কোন section স্ক্রিনে আছে সেটা ধরে nav link highlight করা
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -27,7 +26,6 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
-  // Esc চাপলে বা স্ক্রিন বড় হলে mobile menu বন্ধ
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
@@ -52,7 +50,6 @@ export default function Navbar() {
     try {
       localStorage.setItem("theme", next);
     } catch {
-      // storage বন্ধ থাকলে শুধু এই session এ বদলাবে
     }
   }
 
@@ -69,7 +66,6 @@ export default function Navbar() {
           <span className="truncate text-sm font-medium">{profile.name}</span>
         </a>
 
-        {/* Desktop links */}
         <ul className="hidden items-center gap-7 lg:flex">
           {navLinks.map((link) => (
             <li key={link.id}>
@@ -118,7 +114,6 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* Mobile menu: নিচে নামার animation সহ */}
       <div
         id="mobile-menu"
         inert={!open}
@@ -147,7 +142,6 @@ export default function Navbar() {
               ))}
             </ul>
 
-            {/* ছোট ফোনে নাভবারে Resume বাটন নেই, তাই এখানে */}
             <a
               href={profile.resume}
               download

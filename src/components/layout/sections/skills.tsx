@@ -27,7 +27,6 @@ const lucideIcons: Record<NonNullable<Skill["icon"]>, LucideIcon> = {
 function SkillIcon({ skill }: { skill: Skill }) {
   if (skill.devicon) {
     return (
-      // eslint-disable-next-line @next/next/no-img-element
       <img
         src={`${DEVICON_BASE}/${skill.devicon}/${skill.devicon}-original.svg`}
         alt=""
